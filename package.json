@@ -1,0 +1,26 @@
+{
+  "name": "mcmod-mono",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A clean-room, modular userscript for mcmod.cn",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --dev",
+    "copy": "node build.mjs --copy",
+    "watch": "node build.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "check": "biome check . && tsc --noEmit && node scripts/check-styles.mjs && node build.mjs",
+    "format": "biome check --write .",
+    "fetch-page": "node scripts/fetch-page.mjs"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@types/tampermonkey": "^5.0.2",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0"
+  },
+  "dependencies": {
+    "preact": "^11.3.0"
+  }
+}
