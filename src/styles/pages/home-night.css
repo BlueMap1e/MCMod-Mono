@@ -115,3 +115,91 @@ html.dark[data-page="home"] .main .nav ul li.t24:hover {
   color: var(--mono-text-primary);
   filter: none;
 }
+
+/* 第 3 轮：首屏核心区 .news_block（依据 index_v3.frame.css） */
+html.dark[data-page="home"] .news_block .left .text li {
+  color: var(--mono-text-secondary);
+}
+
+html.dark[data-page="home"] .news_block .left .text li.on {
+  color: var(--mono-accent);
+}
+
+html.dark[data-page="home"] .news_block .left .hover {
+  background-color: var(--mono-accent);
+}
+
+html.dark[data-page="home"] .news_block .left .text #random_refresh,
+html.dark[data-page="home"] .news_block .left .text #new_more,
+html.dark[data-page="home"] .news_block .left .text #edit_more {
+  background-color: var(--mono-surface-elevated);
+  border-color: var(--mono-border-strong);
+  color: var(--mono-text-secondary);
+}
+
+html.dark[data-page="home"] .news_block .left .text #random_refresh:hover,
+html.dark[data-page="home"] .news_block .left .text #new_more:hover,
+html.dark[data-page="home"] .news_block .left .text #edit_more:hover {
+  background-color: var(--mono-surface-hover);
+  color: var(--mono-text-primary);
+}
+
+html.dark[data-page="home"] .news_block .left .block img {
+  border-color: var(--mono-border-subtle);
+}
+
+html.dark[data-page="home"] .news_block .left .name a {
+  color: var(--mono-text-primary);
+}
+
+html.dark[data-page="home"] .news_block .left .block .enname a,
+html.dark[data-page="home"] .news_block .left .time {
+  color: var(--mono-text-secondary);
+}
+
+html.dark[data-page="home"] .news_block .left .name a:hover,
+html.dark[data-page="home"] .news_block .left .block .enname a:hover {
+  color: var(--mono-accent);
+}
+
+/* addarea.png 为透明底黑线雪碧图，借助反相把图标与文字同步映射为浅灰 */
+html.dark[data-page="home"] .news_block .right .addArea a {
+  color: var(--mono-surface-subtle);
+  filter: invert(0.88);
+}
+
+html.dark[data-page="home"] .news_block .right .addArea a:hover {
+  color: var(--mono-background);
+  filter: invert(0.92);
+}
+
+html.dark[data-page="home"] .news_block .right .count,
+html.dark[data-page="home"] .news_block .right .state {
+  background-color: var(--mono-surface-elevated);
+  color: var(--mono-text-primary);
+}
+
+html.dark[data-page="home"] .news_block .right .state p {
+  color: var(--mono-text-primary);
+}
+
+html.dark[data-page="home"] .news_block .right .state .load {
+  color: var(--mono-text-secondary);
+}
+
+html.dark[data-page="home"] .news_block .right .editor {
+  background-color: var(--mono-surface-elevated);
+  border-color: var(--mono-border-subtle);
+}
+
+html.dark[data-page="home"] .news_block .right .editor ul li {
+  color: var(--mono-text-secondary);
+}
+
+html.dark[data-page="home"] .news_block .right .editor ul a {
+  color: var(--mono-accent);
+}
+
+html.dark[data-page="home"] .news_block .right .editor ul a:hover {
+  color: var(--mono-text-primary);
+}
