@@ -2,7 +2,6 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { basename, join } from "node:path";
 
 const errors = [];
-const warnings = [];
 
 const DISALLOWED_BORDER_SHORTHANDS = new Set([
   "border",
@@ -107,16 +106,9 @@ function isBorderClearValue(value) {
   return /^(?:0(?:px)?|none)(?:\s+!important)?$/i.test(value.trim());
 }
 
-function checkNightFile(filePath, requiredPrefix, maxLines) {
+function checkNightFile(filePath, requiredPrefix) {
   if (!existsSync(filePath)) return;
   const raw = readFileSync(filePath, "utf8");
-  const lineCount = raw.split(/\r?\n/).length;
-  if (lineCount > maxLines) {
-    warnings.push(
-      `${filePath}: 当前 ${lineCount} 行，已超过建议上限 ${maxLines} 行，请检查是否出现职责膨胀`,
-    );
-  }
-
   const blocks = extractBlocks(raw);
 
   for (const { selector, body } of blocks) {
@@ -168,7 +160,7 @@ if (existsSync(tokensPath)) {
 }
 
 // 2. Check night-common.css
-checkNightFile("src/styles/night-common.css", "html.dark", 80);
+checkNightFile("src/styles/night-common.css", "html.dark");
 
 // 3. Check pages/*-night.css
 const pagesDir = "src/styles/pages";
@@ -176,12 +168,8 @@ if (existsSync(pagesDir)) {
   for (const file of readdirSync(pagesDir)) {
     if (!file.endsWith("-night.css")) continue;
     const pageName = basename(file, "-night.css");
-    checkNightFile(join(pagesDir, file), `html.dark[data-page="${pageName}"]`, 180);
+    checkNightFile(join(pagesDir, file), `html.dark[data-page="${pageName}"]`);
   }
-}
-
-for (const warning of warnings) {
-  console.warn(`CSS 提示: ${warning}`);
 }
 
 if (errors.length > 0) {
