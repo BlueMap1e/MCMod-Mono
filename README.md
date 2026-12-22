@@ -20,11 +20,19 @@ src/
 ├── main.ts                  # 启动入口、页面标记 (data-page) 与 Feature 调度
 ├── settings.ts              # GM_getValue / GM_setValue 配置封装
 ├── types.ts                 # Feature 与设置类型定义
-├── core/                    # logger / page / shortcut 基础工具
+├── core/                    # console / logger / page 基础工具
 ├── features/                # 独立功能模块（每个功能单文件、可插拔）
-├── styles/
-│   ├── tokens.css           # html.dark 夜间语义变量 (--mono-*)
-│   ├── night-common.css     # 全站最小夜间外壳
-│   └── pages/               # 按 data-page 严格隔离的页面夜间样式
-└── ui/                      # Preact + Shadow DOM 控制台（设置 + 日志）
+└── styles/
+    ├── tokens.css           # html.dark 夜间语义变量 (--mono-*)
+    ├── night-common.css     # 全站最小夜间外壳
+    └── pages/               # 按 data-page 严格隔离的页面夜间样式
 ```
+
+## 浏览器控制台指令
+
+按 `F12` 打开控制台（Console），可直接输入：
+
+- `mcmodMono.status()` — 查看当前页面标记与夜间状态
+- `mcmodMono.mode("dark" | "light" | "auto")` — 切换显示模式并持久化
+- `mcmodMono.force(true | false)` — 临时强开/关闭未适配页面夜间模式
+- `mcmodMono.reset()` — 恢复默认设置

@@ -1,10 +1,8 @@
+import { installConsoleBridge } from "./core/console";
 import { logger } from "./core/logger";
 import { detectPage } from "./core/page";
-import { formatShortcut } from "./core/shortcut";
 import { themeFeature } from "./features/theme";
-import { getSettings } from "./settings";
 import type { Feature } from "./types";
-import { mountControlPanel, togglePanel } from "./ui/mount";
 
 function withRoot(fn: (root: HTMLElement) => void): void {
   if (document.documentElement) {
@@ -25,21 +23,9 @@ withRoot((root) => {
   root.dataset.page = pageTag;
 });
 
-const panelFeature: Feature = {
-  id: "control-panel",
-  name: "Shadow DOM 控制台",
-  runAt: "ready",
-  match: () => true,
-  run: () => {
-    mountControlPanel();
-    if (typeof GM_registerMenuCommand === "function") {
-      const shortcut = formatShortcut(getSettings().panelShortcut);
-      GM_registerMenuCommand(`打开 MCMod-Mono 控制台 (${shortcut})`, () => togglePanel(true));
-    }
-  },
-};
+installConsoleBridge();
 
-const features: Feature[] = [themeFeature, panelFeature];
+const features: Feature[] = [themeFeature];
 
 function runFeatures(phase: "start" | "ready"): void {
   const url = new URL(window.location.href);
@@ -53,7 +39,6 @@ function runFeatures(phase: "start" | "ready"): void {
       void feature.run();
     } catch (error) {
       logger.error(feature.id, String(error));
-      console.error(`[MCMod-Mono] Feature "${feature.id}" failed:`, error);
     }
   }
 }

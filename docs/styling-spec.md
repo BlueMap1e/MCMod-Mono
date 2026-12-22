@@ -37,7 +37,6 @@
 1. **`src/styles/tokens.css`**：仅定义 `html.dark` 下的 `--mono-*` 变量。
 2. **`src/styles/night-common.css`**：仅放全站共享最小外壳（`body`、基础 `a`、顶栏 `.top-main`、通用表单控件），选择器必须以 `html.dark` 开头。建议控制在 80 行内。
 3. **`src/styles/pages/<page>-night.css`**：按 `data-page` 严格隔离，选择器必须以 `html.dark[data-page="<page>"]` 开头。页面未完成核对前不加入 `NIGHT_ADAPTED_PAGES`。建议单页控制在 180 行内。
-4. **`src/ui/panel.css`**：Shadow DOM 完全自包含，禁止引用宿主 `--mm-*` / `--mono-*`。
 
 以上作用域、禁硬编码色值、禁 `border-radius`、禁 `border` 简写加框均由 `scripts/check-styles.mjs` 在 `npm run check` 时静态强校验。
 

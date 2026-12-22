@@ -7,7 +7,6 @@ import tokensCss from "../styles/tokens.css";
 import type { DarkModePreference, Feature, MonoSettings } from "../types";
 
 const DARK_CLASS = "dark";
-const MATRIX_CLASS = "mm-matrix";
 const STYLE_ID = "mcmod-mono-theme";
 
 function resolveIsDark(pref: DarkModePreference): boolean {
@@ -68,7 +67,7 @@ function injectStyle(css: string): void {
 
 export const themeFeature: Feature = {
   id: "theme",
-  name: "夜间模式与 Matrix 皮肤门控",
+  name: "夜间模式",
   runAt: "start",
   match: () => true,
   run: () => {
@@ -80,7 +79,6 @@ export const themeFeature: Feature = {
 
     const applyTheme = (s: MonoSettings) => {
       toggleRootClass(DARK_CLASS, shouldEnableDark(s));
-      toggleRootClass(MATRIX_CLASS, s.matrixSkin);
     };
 
     const settings = getSettings();
@@ -89,16 +87,13 @@ export const themeFeature: Feature = {
     logger.info(
       "theme",
       adapted
-        ? `已应用主题 (page=${page}, mode=${settings.darkMode}, matrix=${settings.matrixSkin})`
+        ? `已应用主题 (page=${page}, mode=${settings.darkMode})`
         : `当前页未适配夜间 (${page})，已跳过暗色以防破版 (force=${settings.forceNightOnUnadapted})`,
     );
 
     subscribeSettings((next) => {
       applyTheme(next);
-      logger.info(
-        "theme",
-        `主题已更新 (page=${page}, dark=${shouldEnableDark(next)}, matrix=${next.matrixSkin})`,
-      );
+      logger.info("theme", `主题已更新 (page=${page}, dark=${shouldEnableDark(next)})`);
     });
 
     window.matchMedia?.("(prefers-color-scheme: dark)").addEventListener("change", () => {

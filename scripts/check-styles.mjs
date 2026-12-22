@@ -180,15 +180,6 @@ if (existsSync(pagesDir)) {
   }
 }
 
-// 4. Check Shadow DOM panel.css stays self-contained
-const panelCssPath = "src/ui/panel.css";
-if (existsSync(panelCssPath)) {
-  const raw = stripComments(readFileSync(panelCssPath, "utf8"));
-  if (/--(?:mm|mono)-/.test(raw)) {
-    errors.push(`${panelCssPath}: Shadow DOM 样式禁止引用宿主 --mm-* / --mono-* 变量`);
-  }
-}
-
 for (const warning of warnings) {
   console.warn(`CSS 提示: ${warning}`);
 }

@@ -3,7 +3,11 @@ declare module "*.css" {
   export default content;
 }
 
-declare module "mono:build-info" {
-  export const BUILD_TIME: string;
-  export const BUILD_MODE: "dev" | "prod";
-}
+declare const cloneInto: (<T>(obj: T, targetScope: object) => T) | undefined;
+declare const exportFunction:
+  | (<T extends (...args: never[]) => unknown>(
+      fn: T,
+      targetScope: object,
+      options?: { defineAs?: string },
+    ) => T)
+  | undefined;

@@ -20,29 +20,9 @@ const banner = `// ==UserScript==
 // @run-at       document-start
 // @grant        GM_getValue
 // @grant        GM_setValue
-// @grant        GM_registerMenuCommand
-// @grant        GM_addStyle
+// @grant        unsafeWindow
 // ==/UserScript==
 `;
-
-const buildInfoPlugin = {
-  name: "build-info",
-  setup(build) {
-    build.onResolve({ filter: /^mono:build-info$/ }, () => ({
-      path: "mono:build-info",
-      namespace: "mono-build-info",
-    }));
-    build.onLoad({ filter: /.*/, namespace: "mono-build-info" }, () => {
-      const now = new Date();
-      const pad = (n) => String(n).padStart(2, "0");
-      const time = `${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
-      return {
-        contents: `export const BUILD_TIME = ${JSON.stringify(time)}; export const BUILD_MODE = ${JSON.stringify(isDev ? "dev" : "prod")};`,
-        loader: "js",
-      };
-    });
-  },
-};
 
 /** @type {esbuild.BuildOptions} */
 const buildOptions = {
@@ -50,9 +30,6 @@ const buildOptions = {
   bundle: true,
   format: "iife",
   target: ["firefox115", "chrome115"],
-  jsx: "automatic",
-  jsxImportSource: "preact",
-  plugins: [buildInfoPlugin],
   outfile: "dist/mcmod-mono.user.js",
   loader: {
     ".css": "text",
