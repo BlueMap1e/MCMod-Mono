@@ -38,6 +38,11 @@ html.dark select {
   border-color: var(--mono-border-strong);
 }
 
+/* 全站“暂无封面”纯白占位图压暗 */
+html.dark img[src$="/pages/class/images/none.jpg"] {
+  filter: invert(0.9) brightness(1.4);
+}
+
 /* 顶栏与下拉菜单（依据 top.frame.css） */
 html.dark .top-main,
 html.dark .top-main .search_box,

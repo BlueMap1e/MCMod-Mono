@@ -326,3 +326,55 @@ html.dark[data-page="home"] .pages_system .Pbtn:hover {
 html.dark[data-page="home"] .pages_system .Pbtn_on {
   color: var(--mono-text-primary) !important;
 }
+
+/* 第 4B 批：评比排行 / 拼音字母检索 / 视频教程 */
+html.dark[data-page="home"] .video_block .title .icon a,
+html.dark[data-page="home"] .chart_block .menu,
+html.dark[data-page="home"] .chart_block .list li a,
+html.dark[data-page="home"] .az_block .list li a,
+html.dark[data-page="home"] .video_block .list li a {
+  color: var(--mono-text-primary);
+}
+
+html.dark[data-page="home"] .video_block .title .icon a:hover,
+html.dark[data-page="home"] .chart_block .list li a:hover,
+html.dark[data-page="home"] .az_block .list li a:hover,
+html.dark[data-page="home"] .video_block .list li a:hover,
+html.dark[data-page="home"] .az_block .menu li:hover {
+  color: var(--mono-accent);
+}
+
+html.dark[data-page="home"] .chart_block .title .text,
+html.dark[data-page="home"] .az_block .title .text,
+html.dark[data-page="home"] .video_block .title .text,
+html.dark[data-page="home"] .chart_block .list li .text,
+html.dark[data-page="home"] .az_block .menu li,
+html.dark[data-page="home"] .video_block .list li .text,
+html.dark[data-page="home"] .video_block .list li .text a {
+  color: var(--mono-text-secondary);
+}
+
+html.dark[data-page="home"] .video_block .list li .text a:hover,
+html.dark[data-page="home"] .az_block .menu li.on {
+  color: var(--mono-text-primary);
+}
+
+html.dark[data-page="home"] .chart_block .menu,
+html.dark[data-page="home"] .chart_block .list,
+html.dark[data-page="home"] .chart_block #chart_1 .menu,
+html.dark[data-page="home"] .chart_block #chart_1 .list {
+  border-color: var(--mono-border-subtle);
+}
+
+html.dark[data-page="home"] .az_block .switch li {
+  background-color: var(--mono-surface-elevated);
+  border-color: var(--mono-border-strong);
+  color: var(--mono-text-secondary);
+}
+
+html.dark[data-page="home"] .az_block .switch li:hover,
+html.dark[data-page="home"] .az_block .switch li.on {
+  background-color: var(--mono-accent);
+  border-color: var(--mono-accent);
+  color: var(--mono-background);
+}
