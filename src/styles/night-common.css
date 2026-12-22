@@ -4,3 +4,120 @@
  * 2. 仅做三件事：浅底压暗、深字提亮、已有浅边压暗（全部走 var(--mono-*)，禁止硬编码色值）。
  * 3. 禁止：border-radius、border 简写加框（只改 border-color 或 0/none）、洗掉分类识别色、任何皮肤/排版改造。
  */
+
+html.dark,
+html.dark body {
+  color-scheme: dark;
+  background-color: var(--mono-background);
+  color: var(--mono-text-primary);
+}
+
+html.dark div,
+html.dark ul,
+html.dark li {
+  color: var(--mono-text-primary);
+}
+
+html.dark a,
+html.dark a:visited {
+  color: var(--mono-accent);
+}
+
+html.dark a:hover {
+  color: var(--mono-text-primary);
+}
+
+html.dark
+  input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]):not(
+    [type="reset"]
+  ),
+html.dark textarea,
+html.dark select {
+  background-color: var(--mono-surface-subtle);
+  color: var(--mono-text-primary);
+  border-color: var(--mono-border-strong);
+}
+
+/* 顶栏与下拉菜单（依据 top.frame.css） */
+html.dark .top-main,
+html.dark .top-main .search_box,
+html.dark .top-main .search_btn {
+  background-color: var(--mono-surface);
+}
+
+html.dark .top-main .navs .def-nav:hover,
+html.dark .top-main .navs .def-nav:active,
+html.dark .top-main .navs .pulldown-nav:hover,
+html.dark .top-main .navs .pulldown-nav:active,
+html.dark .top-main .search_btn:hover {
+  background-color: var(--mono-surface-elevated);
+  color: var(--mono-text-primary);
+}
+
+html.dark .top-main .def-nav.on,
+html.dark .top-main .pulldown-nav.on {
+  background-color: var(--mono-surface-elevated) !important;
+  color: var(--mono-text-primary) !important;
+}
+
+html.dark .top-main .navs a,
+html.dark .top-main .info a,
+html.dark .top-main .info .info-i {
+  color: var(--mono-text-secondary);
+}
+
+html.dark .top-main .info .info-i {
+  border-right-color: var(--mono-border-subtle);
+}
+
+html.dark .top-main .navs .separate {
+  background-color: var(--mono-border-subtle);
+}
+
+html.dark .top-main .search_box #btn {
+  background-color: var(--mono-surface-subtle);
+  border-color: var(--mono-border-strong);
+  color: var(--mono-text-primary);
+}
+
+html.dark .top-main .pulldown .arrow {
+  border-bottom-color: var(--mono-surface-elevated);
+}
+
+html.dark .top-main .pulldown .top_content,
+html.dark .top-main .info .langlist {
+  background-color: var(--mono-surface-elevated);
+  border-color: var(--mono-border-strong);
+  color: var(--mono-text-primary);
+}
+
+html.dark .top-main .navs .app-url .top_content a,
+html.dark .top-main .navs .app-url .li .text,
+html.dark .top-main .info .user-info .top_content a,
+html.dark .top-main .info .more-info .top_content a {
+  color: var(--mono-text-secondary);
+}
+
+html.dark .top-main .navs .app-url .li:hover,
+html.dark .top-main .info .user-info .top_content a:hover,
+html.dark .top-main .info .more-info .top_content a:hover {
+  background-color: var(--mono-surface-hover);
+  color: var(--mono-text-primary);
+}
+
+html.dark .top-main .navs .app-url .li:hover .text {
+  color: var(--mono-text-primary);
+}
+
+html.dark .top-main .navs .current .hover,
+html.dark .top-main .info .lang:hover,
+html.dark .top-main .info .lang.on {
+  background-color: var(--mono-surface-elevated) !important;
+  color: var(--mono-text-primary);
+}
+
+html.dark .top-main .info .user-info .separate-li,
+html.dark .top-main .info .more-info .separate-li {
+  border-top-color: var(--mono-border-subtle);
+  border-bottom-color: transparent;
+}

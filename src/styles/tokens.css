@@ -5,3 +5,17 @@
  *    --mono-text-primary、--mono-border-subtle、--mono-accent）。
  * 3. 禁止：页面名/组件名/皮肤名入变量名、数字档位（dark1~4）、几何属性（如 radius）。
  */
+
+html.dark {
+  --mono-background: #141414;
+  --mono-surface: #1b1b1b;
+  --mono-surface-elevated: #232323;
+  --mono-surface-subtle: #2a2a2a;
+  --mono-surface-hover: rgba(255, 255, 255, 0.06);
+  --mono-text-primary: #e4e4e4;
+  --mono-text-secondary: #a6a6a6;
+  --mono-text-muted: #737373;
+  --mono-border-subtle: rgba(255, 255, 255, 0.09);
+  --mono-border-strong: rgba(255, 255, 255, 0.16);
+  --mono-accent: #5ea1ff;
+}
