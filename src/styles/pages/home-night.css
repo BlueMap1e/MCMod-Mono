@@ -203,3 +203,126 @@ html.dark[data-page="home"] .news_block .right .editor ul a {
 html.dark[data-page="home"] .news_block .right .editor ul a:hover {
   color: var(--mono-text-primary);
 }
+
+/* 第 4A 批：教程 / 社群动态 / 最受欢迎 / 版本检索 / 热门标签 / 贡献榜 */
+html.dark[data-page="home"] .post_block .title .icon a,
+html.dark[data-page="home"] .topic_block .title .icon a,
+html.dark[data-page="home"] .star_block .title .icon a,
+html.dark[data-page="home"] .post_block .list li .postTitle a,
+html.dark[data-page="home"] .topic_block .dec a,
+html.dark[data-page="home"] .card_block ul li a,
+html.dark[data-page="home"] .list_block .list li a,
+html.dark[data-page="home"] .star_block .list li a {
+  color: var(--mono-text-primary);
+}
+
+html.dark[data-page="home"] .post_block .title .icon a:hover,
+html.dark[data-page="home"] .topic_block .title .icon a:hover,
+html.dark[data-page="home"] .star_block .title .icon a:hover,
+html.dark[data-page="home"] .post_block .list li .postTitle a:hover,
+html.dark[data-page="home"] .topic_block .dec a:hover,
+html.dark[data-page="home"] .card_block ul li a:hover,
+html.dark[data-page="home"] .list_block .list li a:hover,
+html.dark[data-page="home"] .star_block .list li a:hover {
+  color: var(--mono-accent);
+}
+
+html.dark[data-page="home"] .post_block .title .text,
+html.dark[data-page="home"] .topic_block .title .text li,
+html.dark[data-page="home"] .card_block .title .text,
+html.dark[data-page="home"] .list_block .title .text,
+html.dark[data-page="home"] .tag_block .title .text,
+html.dark[data-page="home"] .star_block .title .text li,
+html.dark[data-page="home"] .post_block .list li .postTitle .score,
+html.dark[data-page="home"] .post_block .list li .postText a,
+html.dark[data-page="home"] .post_block .list li .postText li.mainMod a,
+html.dark[data-page="home"] .topic_block .dec span,
+html.dark[data-page="home"] .card_block ul li .text,
+html.dark[data-page="home"] .star_block .list li .num {
+  color: var(--mono-text-secondary);
+}
+
+html.dark[data-page="home"] .topic_block .title .text li.on,
+html.dark[data-page="home"] .star_block .title .text li.on {
+  color: var(--mono-accent);
+}
+
+html.dark[data-page="home"] .topic_block .title .hover,
+html.dark[data-page="home"] .star_block .title .hover {
+  background-color: var(--mono-accent);
+}
+
+html.dark[data-page="home"] .post_block .title .more a,
+html.dark[data-page="home"] .list_block .title .more {
+  background-color: var(--mono-surface-elevated);
+  border-color: var(--mono-border-strong) !important;
+  color: var(--mono-text-secondary);
+}
+
+html.dark[data-page="home"] .list_block .title .more a {
+  color: var(--mono-text-secondary);
+}
+
+html.dark[data-page="home"] .post_block .title .more a:hover,
+html.dark[data-page="home"] .list_block .title .more:hover {
+  background-color: var(--mono-surface-hover);
+  color: var(--mono-text-primary);
+}
+
+html.dark[data-page="home"] .list_block .title .more:hover a,
+html.dark[data-page="home"] .post_block .list li .postText a:hover,
+html.dark[data-page="home"] .post_block .list li .postText li.mainMod a:hover {
+  color: var(--mono-text-primary);
+}
+
+html.dark[data-page="home"] .post_block .list li .postText li.mainMod {
+  border-color: var(--mono-border-subtle);
+}
+
+html.dark[data-page="home"] .topic_block .un {
+  color: var(--mono-text-secondary) !important;
+}
+
+html.dark[data-page="home"] .topic_block .un:hover {
+  color: var(--mono-text-primary) !important;
+}
+
+html.dark[data-page="home"] .list_block .menu li a {
+  background-color: var(--mono-surface-elevated);
+  border-color: var(--mono-border-strong);
+  color: var(--mono-text-secondary);
+}
+
+html.dark[data-page="home"] .list_block .menu li a:hover,
+html.dark[data-page="home"] .list_block .menu li a.on {
+  background-color: var(--mono-accent);
+  border-color: var(--mono-accent);
+  color: var(--mono-background);
+}
+
+html.dark[data-page="home"] .tag_block .list a {
+  filter: brightness(1.45);
+}
+
+html.dark[data-page="home"] .tag_block .list a:hover {
+  filter: brightness(1.7);
+}
+
+/* 分页条（依据 index_v3.frame.css 与 pages.css；版本检索与分类块共用） */
+html.dark[data-page="home"] .pages_system .Pbtn,
+html.dark[data-page="home"] .pages_system .Pbtn_on {
+  background-color: transparent !important;
+}
+
+html.dark[data-page="home"] .pages_system .Pbtn,
+html.dark[data-page="home"] .pages_system span {
+  color: var(--mono-text-secondary);
+}
+
+html.dark[data-page="home"] .pages_system .Pbtn:hover {
+  color: var(--mono-accent);
+}
+
+html.dark[data-page="home"] .pages_system .Pbtn_on {
+  color: var(--mono-text-primary) !important;
+}
