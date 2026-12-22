@@ -1,6 +1,6 @@
 /*
  * 首页夜间可读性层（pages/home-night.css）
- * 1. 每条选择器必须严格以 html.dark[data-page="home"] 开头。
- * 2. 仅做三件事：浅底压暗、深字提亮、白边压暗（全部走 tokens.css 的 --mono-* 变量）。
- * 3. 禁止：border-radius、洗掉原站分类识别色（如 .nav 彩色项）、Matrix 风格改造。
+ * 1. 每条选择器必须严格以 html.dark[data-page="home"] 开头（建议 <= 180 行）。
+ * 2. 必须先核对 .cache/pages/home/ 实站 HTML/CSS 再写规则；全部颜色走 var(--mono-*)。
+ * 3. 禁止：border-radius、border 简写加框（只改 border-color 或 0/none）、洗掉分类识别色、任何皮肤/排版改造。
  */

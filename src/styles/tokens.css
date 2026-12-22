@@ -3,5 +3,5 @@
  * 1. 仅在 html.dark 下定义变量，不污染日间 :root。
  * 2. 统一采用完整英文语义命名：--mono-<类别>-<角色>（如 --mono-background、--mono-surface、
  *    --mono-text-primary、--mono-border-subtle、--mono-accent）。
- * 3. 禁止：页面名/组件名入变量名、数字档位（dark1~4）、几何/Matrix 属性（如 radius）。
+ * 3. 禁止：页面名/组件名/皮肤名入变量名、数字档位（dark1~4）、几何属性（如 radius）。
  */
