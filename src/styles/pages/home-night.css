@@ -378,3 +378,110 @@ html.dark[data-page="home"] .az_block .switch li.on {
   border-color: var(--mono-accent);
   color: var(--mono-background);
 }
+
+/* 第 5 轮：分类卡片区 .class_block、友情链接 .un_links 与页脚 .under */
+html.dark[data-page="home"] .class_block .title a,
+html.dark[data-page="home"] .class_block .left .list .name a:not(:hover),
+html.dark[data-page="home"] .class_block .right .list a:not(:hover),
+html.dark[data-page="home"] .un_info li strong {
+  color: var(--mono-text-primary);
+}
+
+html.dark[data-page="home"] .class_block .title a:hover,
+html.dark[data-page="home"] .class_block .left .list .name.t6 a:hover,
+html.dark[data-page="home"] .class_block .left .list .name.t7 a:hover,
+html.dark[data-page="home"] .class_block .left .list .name.t21 a:hover,
+html.dark[data-page="home"] .class_block .right .list.t6 a:hover,
+html.dark[data-page="home"] .class_block .right .list.t7 a:hover,
+html.dark[data-page="home"] .class_block .right .list.t21 a:hover,
+html.dark[data-page="home"] .class_block .right .title .text li.on {
+  color: var(--mono-accent);
+}
+
+html.dark[data-page="home"] .class_block .right .list.t1 a:hover,
+html.dark[data-page="home"] .class_block .right .list.t2 a:hover,
+html.dark[data-page="home"] .class_block .right .list.t3 a:hover,
+html.dark[data-page="home"] .class_block .right .list.t4 a:hover,
+html.dark[data-page="home"] .class_block .right .list.t5 a:hover,
+html.dark[data-page="home"] .class_block .right .list.t23 a:hover,
+html.dark[data-page="home"] .class_block .right .list.t24 a:hover {
+  filter: brightness(1.35);
+}
+
+html.dark[data-page="home"] .class_block .left .title .text,
+html.dark[data-page="home"] .class_block .right .title .text li,
+html.dark[data-page="home"] .class_block .left .list .block .info .num,
+html.dark[data-page="home"] .class_block .left .list .block .info .push,
+html.dark[data-page="home"] .class_block .left .list .block .info .like,
+html.dark[data-page="home"] .class_block .left .list .items .noitems,
+html.dark[data-page="home"] .class_block .right .list .no1 .rank,
+html.dark[data-page="home"] .un_info li a,
+html.dark[data-page="home"] .un_info p,
+html.dark[data-page="home"] .un_info span,
+html.dark[data-page="home"] #showsectime,
+html.dark[data-page="home"] .un_info .copyleft,
+html.dark[data-page="home"] .un_info .copyright a,
+html.dark[data-page="home"] .un_info .copyleft a {
+  color: var(--mono-text-secondary);
+}
+
+html.dark[data-page="home"] .class_block .right .title .hover {
+  background-color: var(--mono-accent);
+}
+
+html.dark[data-page="home"] .class_block .left .more a,
+html.dark[data-page="home"] .class_block .right .more a {
+  background-color: var(--mono-surface-elevated);
+  border-color: var(--mono-border-strong);
+  color: var(--mono-text-secondary);
+}
+
+html.dark[data-page="home"] .class_block .left .more a:hover,
+html.dark[data-page="home"] .class_block .right .more a:hover {
+  background-color: var(--mono-surface-hover);
+  color: var(--mono-text-primary);
+}
+
+html.dark[data-page="home"] .class_block .left .list .frame {
+  background-color: var(--mono-surface-elevated);
+  border-color: var(--mono-border-subtle);
+}
+
+html.dark[data-page="home"] .class_block .left .list .name a {
+  background-color: var(--mono-surface-elevated);
+}
+
+html.dark[data-page="home"] .class_block .left .list .block img,
+html.dark[data-page="home"] .class_block .left .list .items,
+html.dark[data-page="home"] .un_links li img {
+  border-color: var(--mono-border-subtle);
+}
+
+html.dark[data-page="home"] .class_block .left .list .items .item_hover,
+html.dark[data-page="home"] .class_block .right .list .no1 .rank i {
+  background-color: transparent;
+}
+
+html.dark[data-page="home"] .class_block .right li i:not(.n1):not(.n2):not(.n3) {
+  background-color: var(--mono-surface-subtle);
+  color: var(--mono-text-secondary);
+}
+
+html.dark[data-page="home"] .un_links {
+  background-color: var(--mono-background);
+}
+
+html.dark[data-page="home"] .un_links li {
+  border-top-color: var(--mono-border-subtle) !important;
+}
+
+html.dark[data-page="home"] .under {
+  background-image: none;
+  background-color: var(--mono-surface);
+}
+
+html.dark[data-page="home"] .un_info li a:hover,
+html.dark[data-page="home"] .un_info .copyright a:hover,
+html.dark[data-page="home"] .un_info .copyleft a:hover {
+  color: var(--mono-text-primary);
+}
