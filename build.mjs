@@ -4,6 +4,8 @@ import { createServer } from "node:http";
 import * as esbuild from "esbuild";
 
 const pkg = JSON.parse(readFileSync("./package.json", "utf8"));
+const iconSvg = readFileSync("./assets/icon.svg", "utf8").replace(/>\s+</g, "><").trim();
+const iconDataUri = `data:image/svg+xml;base64,${Buffer.from(iconSvg, "utf8").toString("base64")}`;
 const isWatch = process.argv.includes("--watch");
 const isDev = process.argv.includes("--dev");
 const isCopy = process.argv.includes("--copy");
@@ -15,6 +17,7 @@ const banner = `// ==UserScript==
 // @version      ${pkg.version}
 // @description  ${pkg.description}
 // @author       BlueMap1e
+// @icon         ${iconDataUri}
 // @match        *://*.mcmod.cn/*
 // @exclude      *://help.mcmod.cn/*
 // @run-at       document-start
