@@ -4,3 +4,114 @@
  * 2. 必须先核对 .cache/pages/home/ 实站 HTML/CSS 再写规则；全部颜色走 var(--mono-*)。
  * 3. 禁止：border-radius、border 简写加框（只改 border-color 或 0/none）、洗掉分类识别色、任何皮肤/排版改造。
  */
+
+/* 第 2 轮：首页主体容器一级抬升、Banner 副导航与右侧悬浮导航 */
+html.dark[data-page="home"] .main {
+  background-color: var(--mono-surface);
+}
+
+html.dark[data-page="home"] .main::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* Banner 副导航（依据 index_v3.frame.css 与 mc.index_v3.functions.js） */
+html.dark[data-page="home"] .m_menu {
+  opacity: 0.85 !important;
+}
+
+html.dark[data-page="home"] .banner:hover .m_menu,
+html.dark[data-page="home"] .m_menu:hover,
+html.dark[data-page="home"] .m_menu:focus-within {
+  opacity: 0.98 !important;
+}
+
+html.dark[data-page="home"] .banner .m_menu .m_center {
+  background-image: none;
+  background-color: var(--mono-surface-elevated);
+}
+
+html.dark[data-page="home"] .m_center li a {
+  border-right-color: var(--mono-border-subtle);
+  color: var(--mono-text-secondary);
+}
+
+html.dark[data-page="home"] .m_center li a:hover {
+  color: var(--mono-text-primary);
+}
+
+html.dark[data-page="home"] .m_center ._search .text {
+  background-color: var(--mono-surface-subtle);
+  border-color: var(--mono-border-strong);
+  color: var(--mono-text-primary) !important;
+  caret-color: var(--mono-text-primary);
+}
+
+html.dark[data-page="home"] .m_center ._search .btn {
+  clip-path: inset(1px 1px 1px 0);
+  filter: invert(1) brightness(2.9);
+}
+
+html.dark[data-page="home"] .ModClass {
+  background-color: var(--mono-surface-elevated);
+  border-color: var(--mono-border-strong);
+}
+
+html.dark[data-page="home"] .ModClass li a {
+  color: var(--mono-text-primary);
+}
+
+/* 右侧悬浮跳转栏（依据 index_v3.frame.css） */
+html.dark[data-page="home"] .main .nav ul {
+  background-color: var(--mono-surface-elevated);
+  border-color: var(--mono-border-subtle);
+  opacity: 0.92;
+}
+
+html.dark[data-page="home"] .main .nav ul:hover {
+  opacity: 1;
+}
+
+html.dark[data-page="home"] .main .nav ul .line {
+  background-color: var(--mono-border-subtle);
+}
+
+html.dark[data-page="home"] .main .nav ul li.today,
+html.dark[data-page="home"] .main .nav ul li.category,
+html.dark[data-page="home"] .main .nav ul li.pyaz,
+html.dark[data-page="home"] .main .nav ul li.bt,
+html.dark[data-page="home"] .main .nav ul li.t6,
+html.dark[data-page="home"] .main .nav ul li.t7 {
+  background-color: transparent;
+  color: var(--mono-text-secondary);
+}
+
+html.dark[data-page="home"] .main .nav ul li.t1,
+html.dark[data-page="home"] .main .nav ul li.t2,
+html.dark[data-page="home"] .main .nav ul li.t3,
+html.dark[data-page="home"] .main .nav ul li.t4,
+html.dark[data-page="home"] .main .nav ul li.t5,
+html.dark[data-page="home"] .main .nav ul li.t23,
+html.dark[data-page="home"] .main .nav ul li.t24 {
+  background-color: transparent;
+  filter: brightness(1.3);
+}
+
+html.dark[data-page="home"] .main .nav ul li.today:hover,
+html.dark[data-page="home"] .main .nav ul li.category:hover,
+html.dark[data-page="home"] .main .nav ul li.pyaz:hover,
+html.dark[data-page="home"] .main .nav ul li.bt:hover,
+html.dark[data-page="home"] .main .nav ul li.t1:hover,
+html.dark[data-page="home"] .main .nav ul li.t2:hover,
+html.dark[data-page="home"] .main .nav ul li.t3:hover,
+html.dark[data-page="home"] .main .nav ul li.t4:hover,
+html.dark[data-page="home"] .main .nav ul li.t5:hover,
+html.dark[data-page="home"] .main .nav ul li.t6:hover,
+html.dark[data-page="home"] .main .nav ul li.t7:hover,
+html.dark[data-page="home"] .main .nav ul li.t23:hover,
+html.dark[data-page="home"] .main .nav ul li.t24:hover {
+  background-color: var(--mono-surface-hover);
+  color: var(--mono-text-primary);
+  filter: none;
+}

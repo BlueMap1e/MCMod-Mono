@@ -74,6 +74,11 @@ html.dark .top-main .navs .separate {
   background-color: var(--mono-border-subtle);
 }
 
+html.dark .top-main .search_box #key {
+  color: var(--mono-text-primary) !important;
+  caret-color: var(--mono-text-primary);
+}
+
 html.dark .top-main .search_box #btn {
   background-color: var(--mono-surface-subtle);
   border-color: var(--mono-border-strong);
